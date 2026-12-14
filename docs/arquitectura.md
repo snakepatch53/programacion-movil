@@ -21,7 +21,7 @@ src/
 │   └── (session)/               # con sesión
 │       ├── _layout.tsx          # tabs
 │       ├── users/               # lista y detalle
-│       ├── my-tasks.tsx
+│       ├── ejemplos/            # ejemplos de clase
 │       ├── api/                 # demos de consumo de APIs
 │       └── profile.tsx
 │
@@ -93,8 +93,12 @@ src/
 │   │   ├── users/
 │   │   │   └── index/
 │   │   │       └── user-card.tsx
-│   │   ├── my-tasks/
-│   │   │   └── task-form.tsx
+│   │   ├── ejemplos/
+│   │   │   ├── mis-tareas/
+│   │   │   │   ├── task-form.tsx
+│   │   │   │   ├── tasks-manager.tsx
+│   │   │   │   └── mis-tareas.tsx
+│   │   │   └── ...
 │   │   └── api/
 │   │       └── posts/
 │   │           └── index/
@@ -163,18 +167,17 @@ No se duplica. Se mueve y se actualizan los imports.
 | ----------------------------------- | ----------------------------------- |
 | `app/(session)/users/index.tsx`     | `features/session/users/index/`     |
 | `app/(session)/users/[id].tsx`      | `features/session/users/[id]/`      |
-| `app/(session)/my-tasks.tsx`        | `features/session/my-tasks/`        |
 | `app/(session)/api/posts/index.tsx` | `features/session/api/posts/index/` |
 | `app/(guest)/login.tsx`             | `features/guest/login/`             |
 
 Dentro de una feature los archivos van planos. Solo se crean subcarpetas si la página tiene muchas partes. No se repiten `components/`, `hooks/` ni `db/` por cada página.
 
-### Ejemplo: `TaskItem` vs `TaskForm`
+### Ejemplo: tareas compartidas
 
-- `TaskForm` solo lo usa `my-tasks` → `features/session/my-tasks/task-form.tsx`.
-- `TaskItem` lo usan `my-tasks` y `users/[id]` → `components/session/tasks/task-item.tsx`.
+- `TasksManager` y `TaskForm` solo los usa el ejemplo `ejemplos/mis-tareas` → `features/session/ejemplos/mis-tareas/`.
+- `TaskItem` lo usan `users/[id]` y `ejemplos/mis-tareas` → `components/session/tasks/task-item.tsx`.
 
-Si mañana el detalle de usuario también permite crear tareas, `TaskForm` se promueve a `components/session/tasks/`.
+Si otra página necesita el formulario de tareas, `TaskForm` se promueve a `components/session/tasks/`.
 
 ### Ejemplo: `LoginForm`
 

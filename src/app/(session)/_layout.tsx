@@ -35,25 +35,25 @@ export default function AuthLayout() {
             />
 
             <Tabs.Screen
-                name="my-tasks"
-                options={{
-                    title: 'Mis tareas',
-                    tabBarIcon: ({ focused, color }) => (
-                        <Icon
-                            name={focused ? 'checkbox' : 'checkbox-outline'}
-                            size={22}
-                            color={color}
-                        />
-                    ),
-                }}
-            />
-
-            <Tabs.Screen
                 name="api"
                 options={{
                     title: 'API',
                     tabBarIcon: ({ focused, color }) => (
                         <Icon name={focused ? 'cloud' : 'cloud-outline'} size={22} color={color} />
+                    ),
+                }}
+            />
+
+            <Tabs.Screen
+                name="ejemplos"
+                options={{
+                    title: 'Ejemplos',
+                    tabBarIcon: ({ focused, color }) => (
+                        <Icon
+                            name={focused ? 'school' : 'school-outline'}
+                            size={22}
+                            color={color}
+                        />
                     ),
                 }}
             />
