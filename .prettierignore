@@ -1,0 +1,9 @@
+node_modules
+.expo
+dist
+web-build
+video
+assets
+pnpm-lock.yaml
+expo-env.d.ts
+src/uniwind-types.d.ts

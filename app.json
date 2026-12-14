@@ -1,0 +1,44 @@
+{
+    "expo": {
+        "name": "IST Sucúa",
+        "slug": "ist-sucua",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/images/icon.png",
+        "scheme": "istsucua",
+        "userInterfaceStyle": "automatic",
+        "ios": {
+            "bundleIdentifier": "ec.edu.istsucua.app"
+        },
+        "android": {
+            "package": "ec.edu.istsucua.app",
+            "versionCode": 1,
+            "adaptiveIcon": {
+                "backgroundColor": "#009A22",
+                "foregroundImage": "./assets/images/adaptive-icon-foreground.png",
+                "monochromeImage": "./assets/images/adaptive-icon-monochrome.png"
+            },
+            "predictiveBackGestureEnabled": false
+        },
+        "web": {
+            "output": "server",
+            "favicon": "./assets/images/favicon.png"
+        },
+        "plugins": [
+            "expo-router",
+            [
+                "expo-splash-screen",
+                {
+                    "backgroundColor": "#009A22",
+                    "image": "./assets/images/splash-icon.png",
+                    "imageWidth": 160
+                }
+            ],
+            "expo-sqlite"
+        ],
+        "experiments": {
+            "typedRoutes": true,
+            "reactCompiler": true
+        }
+    }
+}
