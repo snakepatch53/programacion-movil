@@ -51,6 +51,35 @@ export const gruposEjemplos: GruposEjemplos[] = [
         ],
     },
     {
+        title: 'Unidad II · Movilidad y localización',
+        items: [
+            {
+                href: '/ejemplos/peticion-timeout',
+                title: 'Petición con timeout',
+                description:
+                    'Simula un servidor lento y observa cómo AbortController corta la petición a tiempo.',
+                icon: 'timer-outline',
+                kind: 'Interactivo',
+            },
+            {
+                href: '/ejemplos/reintentar-pedido',
+                title: 'Reintentar sin duplicar',
+                description:
+                    'Reintenta un pedido con id único y comprueba que el servidor no lo registra dos veces.',
+                icon: 'refresh-outline',
+                kind: 'Interactivo',
+            },
+            {
+                href: '/ejemplos/ubicacion',
+                title: 'Ubicación actual',
+                description:
+                    'Pide permiso y obtén tu posición con expo-location y Accuracy.Balanced.',
+                icon: 'location-outline',
+                kind: 'Interactivo',
+            },
+        ],
+    },
+    {
         title: 'De la app',
         items: [
             {
@@ -77,6 +106,27 @@ export const gruposEjemplos: GruposEjemplos[] = [
                 title: 'Errores comunes',
                 description: 'Tres errores frecuentes al empezar con componentes y JSX.',
                 icon: 'warning-outline',
+                kind: 'Referencia',
+            },
+            {
+                href: '/ejemplos/desafios-movilidad',
+                title: 'Desafíos de la movilidad',
+                description: 'Seis retos de una app en movimiento y su estrategia.',
+                icon: 'speedometer-outline',
+                kind: 'Referencia',
+            },
+            {
+                href: '/ejemplos/tecnologias-localizacion',
+                title: 'Tecnologías de localización',
+                description: 'GPS, Wi-Fi, Bluetooth y NFC: alcance, precisión y consumo.',
+                icon: 'map-outline',
+                kind: 'Referencia',
+            },
+            {
+                href: '/ejemplos/seguridad-movil',
+                title: 'Seguridad móvil',
+                description: 'HTTPS, permisos, idempotencia y buenas prácticas.',
+                icon: 'shield-checkmark-outline',
                 kind: 'Referencia',
             },
         ],

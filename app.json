@@ -34,7 +34,13 @@
                     "imageWidth": 160
                 }
             ],
-            "expo-sqlite"
+            "expo-sqlite",
+            [
+                "expo-location",
+                {
+                    "locationWhenInUsePermission": "Permite que IST Sucúa use tu ubicación mientras usas la app para mostrar tu posición actual."
+                }
+            ]
         ],
         "experiments": {
             "typedRoutes": true,

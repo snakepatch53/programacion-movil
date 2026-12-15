@@ -15,7 +15,7 @@ export function EjemplosMenu() {
         <Screen>
             <ScreenHeader
                 title="Ejemplos"
-                subtitle="Programa Móvil y React Native · Unidad I. Elige un ejemplo para probarlo."
+                subtitle="Programación Móvil y React Native · Unidades I y II. Elige un ejemplo para probarlo."
                 action={<ThemeToggle />}
             />
 
